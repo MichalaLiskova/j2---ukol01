@@ -1,0 +1,28 @@
+
+body {
+    background-color: cadetblue;
+    font-family: helvetica;
+    font-size:  large;
+
+}
+
+h1 {
+    text-align: center;
+}
+
+h2 {
+    text-align: center;
+}
+
+a {
+    width: 300px;
+    display: block;
+    background-color: darkslategray;
+    color: bisque;
+    padding: 50px;
+    margin: 20px;
+}
+p > a  { display: contents;
+
+}
+
