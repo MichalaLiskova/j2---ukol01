@@ -2,7 +2,7 @@
 body {
     background-color: cadetblue;
     font-family: helvetica;
-    font-size:  large;
+    font-size: large;
 
 }
 
@@ -18,11 +18,36 @@ a {
     width: 300px;
     display: block;
     background-color: darkslategray;
-    color: bisque;
+    color: chocolate;
     padding: 50px;
     margin: 20px;
 }
-p > a  { display: contents;
+
+
+p > a {
+    display: contents;
+    color: black;
+    font-weight: bolder;
+    font-style: italic;
+   text-decoration: underline;
+
+
+}
+
+div.psi {
+    border-radius: 5px;
+    border-color: #EEEEEE;
+    background-color: #CCCCCC;
+    padding: 50px;
+    margin: 20px
+}
+
+div.text {
+    font-size: large;
+    background: burlywood;
+    font-family: Calibri;
+    padding: 50px;
+    margin: 20px
 
 }
 
